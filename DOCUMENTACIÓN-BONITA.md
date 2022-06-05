@@ -33,4 +33,5 @@ Cuando tengas 4 demonios aparecerá un mensaje de Lilith indicando que vuelvas a
 
 Si quieres guardar partida, puedes pulsar el botón inferior izquierdo, este guardará las condiciones de la partida, haciendo que si vuelves al menú y seguidamente vuelves a iniciar el juego, los demonios liberados y la vida seguirán igual, pero empezarás desde el punto de inicio y con todos los enemigos de vuelta, ¡ten cuidado!
 
-Nota: los botones de Load y Controles son meramente decorativos. 
+En el menú principal, si pulsas start empiezas una partida nueva, en cambio si pulsas load (en caso que tengas una partida guardada) te cargará esta.
+El botón de controles es meramente decorativo
