@@ -19,8 +19,10 @@ Otro problema encontrado son los enemigos, los cuales nos han dado mucha, mucha 
 
 El menú de pausa también nos ha traído muchos problemas, el intentar que este realmente pausara el juego, nos ha costado hacer que el juego parase completamente al abrir el menú.
 
-## ENLACE GITHUB PAGES
+El problema que nos ha preocupado mas, es el hecho de que el gitHub pages no nos funciona, hemos cambiado los links tal como nos indicó pero sigue sin encontrar las páginas al pulsar cualquier opción del índice.
 
+## ENLACE GITHUB PAGES
+[LINK HABELAS HAILAS](https://habelashailas.github.io/HabelasHailas/)
 
 ## MANUAL DE USUARIO DEL JUEGO
 Empiezas el juego encima de la plataforma de Lilith, para moverte puedes usar "WASD", si por tu camino te encuentras con un lobo deberás esquivarlo, ya que si chocas con él te restará vida, para poder atacarlo deberás estar mirando hacia su dirección y pulsar la tecla E, ten en cuenta que tarda unos segundos en cargar en los cuales el lobo podría llegar a atacarte antes.
@@ -30,3 +32,5 @@ Si por tu camino consigues encontrar los demonios podrás pulsar la letra Q, est
 Cuando tengas 4 demonios aparecerá un mensaje de Lilith indicando que vuelvas a la plataforma central, si por algún casual eres más rápido en llegar que el texto en desaparecer, no pasaras de escena hasta que este desaparezca (esto es para dar tiempo a leer a todos).
 
 Si quieres guardar partida, puedes pulsar el botón inferior izquierdo, este guardará las condiciones de la partida, haciendo que si vuelves al menú y seguidamente vuelves a iniciar el juego, los demonios liberados y la vida seguirán igual, pero empezarás desde el punto de inicio y con todos los enemigos de vuelta, ¡ten cuidado!
+
+Nota: los botones de Load y Controles son meramente decorativos. 
